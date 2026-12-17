@@ -234,6 +234,7 @@ lab-inventory-system/
 ## 👤 Author & Acknowledgments
 
 - **Author**: Arya Warang
+
 Members- Aditya Yadav & Aayush Sawant 
 - **Institution**: SIES Graduate School of Technology, Navi Mumbai
 - **Department**: Information Technology
